@@ -1,0 +1,663 @@
+
+   /* GLOBAL STYLES */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+:root {
+    --green-dark: #173b14;
+    --green: #315b25;
+    --green-light: #e9efe6;
+    --white: #ffffff;
+    --text-dark: #303030;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+
+.main-navbar {
+
+    background: var(--green-dark);
+    padding: 10px 0;
+    transition: .4s;
+
+}
+
+
+.main-navbar img {
+
+    width: 150px;
+
+}
+
+
+.navbar-nav .nav-link {
+
+    color: white;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: .3s;
+
+}
+
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .active {
+
+    color: #d4e6c8;
+
+}
+
+
+
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+
+.hero-section {
+
+    margin-top: 65px;
+
+}
+
+
+
+.carousel-item {
+
+    height: 430px;
+
+}
+
+
+
+.carousel-item img {
+
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+
+
+.carousel-item::after {
+
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,.25);
+
+}
+
+
+
+.hero-overlay {
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    z-index: 2;
+
+}
+
+
+
+.hero-overlay h1 {
+
+    color: white;
+    font-size: 90px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    animation: zoomText 1.5s ease;
+
+}
+
+
+
+@keyframes zoomText {
+
+    from {
+        transform: scale(.7);
+        opacity:0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity:1;
+    }
+
+}
+
+
+
+
+/* =========================
+ INTRO SECTION
+========================= */
+
+
+.intro-section {
+
+    background: var(--green-dark);
+    color:white;
+    padding:25px 0 35px;
+
+}
+
+
+
+.intro-section h4 {
+
+    font-size:16px;
+    font-weight:400;
+
+}
+
+
+
+.intro-section p {
+
+    max-width:850px;
+    margin:25px auto;
+    font-size:13px;
+    line-height:1.8;
+
+}
+
+
+
+.intro-buttons a {
+
+    color:white;
+    font-size:13px;
+    font-weight:600;
+
+}
+
+
+.intro-buttons span {
+
+    margin:0 15px;
+
+}
+
+
+
+
+
+
+/* =========================
+ SECTION TITLE
+========================= */
+
+
+.section-title {
+
+    text-align:center;
+    margin-bottom:45px;
+
+}
+
+
+.section-title h2 {
+
+    color:var(--green-dark);
+    font-weight:800;
+    font-size:32px;
+    text-transform:uppercase;
+
+}
+
+
+.section-title p {
+
+    color:var(--green);
+    font-weight:600;
+    font-size:14px;
+
+}
+
+
+
+
+/* =========================
+ WHAT WE DO
+========================= */
+
+
+.what-section {
+
+    padding:60px 0;
+
+}
+
+
+
+.pillar-box {
+
+    padding:20px;
+    transition:.4s;
+
+}
+
+
+.pillar-box:hover {
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.pillar-box h3 {
+
+    color:var(--green);
+    font-size:22px;
+    font-weight:700;
+
+}
+
+
+
+.pillar-box p {
+
+    font-size:14px;
+    line-height:1.8;
+
+}
+
+
+
+.pillar-box strong {
+
+    color:var(--green);
+    font-size:13px;
+
+}
+
+
+
+
+
+/* =========================
+ FOCUS AREAS
+========================= */
+
+
+.focus-section {
+
+    background:#faf8f1;
+    padding:60px 0;
+
+}
+
+
+
+.focus-card {
+
+    position:relative;
+    overflow:hidden;
+    border-radius:10px;
+    height:180px;
+
+}
+
+
+
+.focus-card img {
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+
+
+.focus-card:hover img {
+
+    transform:scale(1.12);
+
+}
+
+
+
+.focus-card::after {
+
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+    transparent,
+    rgba(0,0,0,.7)
+    );
+
+}
+
+
+
+.focus-card span {
+
+    position:absolute;
+    bottom:15px;
+    left:10px;
+    color:white;
+    z-index:2;
+    font-size:14px;
+    font-weight:600;
+
+}
+
+
+
+
+
+
+
+/* =========================
+ GRANT SECTION
+========================= */
+
+
+.grant-section {
+
+    padding:70px 0;
+
+}
+
+
+
+.grant-section h2 {
+
+    color:var(--green-dark);
+    font-weight:700;
+    font-size:28px;
+
+}
+
+
+
+.grant-section p {
+
+    font-size:14px;
+    line-height:1.8;
+
+}
+
+
+
+.grant-section img {
+
+    border-radius:15px;
+
+}
+
+
+
+.btn-main {
+
+    display:inline-block;
+    background:var(--green-dark);
+    color:white;
+    padding:10px 25px;
+    border-radius:25px;
+    font-size:13px;
+    transition:.3s;
+
+}
+
+
+.btn-main:hover {
+
+    background:#406b30;
+    color:white;
+    transform:translateY(-3px);
+
+}
+
+
+
+
+
+
+/* =========================
+ EVENTS
+========================= */
+
+
+.events-section {
+
+    background:#eef2ea;
+    padding:60px 0;
+
+}
+
+
+
+.event-card {
+
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    max-width:850px;
+    margin:auto;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+
+}
+
+
+
+.event-card:hover {
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.event-card h4 {
+
+    color:var(--green);
+    font-size:20px;
+
+}
+
+
+
+.event-meta {
+
+    margin:20px 0;
+
+}
+
+
+
+.event-meta span {
+
+    background:#edf5e8;
+    padding:5px 15px;
+    border-radius:20px;
+    font-size:12px;
+    margin-right:10px;
+
+}
+
+
+
+
+
+
+
+/* =========================
+ FOOTER
+========================= */
+
+
+.footer {
+
+    background:linear-gradient(
+    135deg,
+    #15320f,
+    #061406
+    );
+
+    color:white;
+    padding:50px 0 20px;
+
+}
+
+
+
+.footer-logo {
+
+    width:150px;
+    margin-bottom:20px;
+
+}
+
+
+
+.footer h5 {
+
+    margin-bottom:20px;
+
+}
+
+
+
+.social-icons a {
+
+    width:35px;
+    height:35px;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+    color:var(--green-dark);
+    border-radius:50%;
+    margin-right:8px;
+    transition:.3s;
+
+}
+
+
+
+.social-icons a:hover {
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.footer button {
+
+    background:white;
+    border:none;
+    padding:10px 35px;
+    border-radius:25px;
+    font-weight:600;
+
+}
+
+
+
+.copyright {
+
+    text-align:center;
+    font-size:12px;
+
+}
+
+
+
+
+
+
+/* =========================
+ SCROLL ANIMATION CLASS
+========================= */
+
+
+.reveal {
+
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+
+}
+
+
+.reveal.active {
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+
+
+.pillar-box,
+.focus-card,
+.grant-section,
+.event-card {
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.8s ease;
+}
+
+
+.pillar-box.show,
+.focus-card.show,
+.grant-section.show,
+.event-card.show {
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+.navbar-scrolled {
+    background:#102b0d;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
